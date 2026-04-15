@@ -66,9 +66,9 @@ cout << "welcome to the oreo cookie calculator" << endl;
 
   cout << oreosEaten << " Oreos equals " << servings << " servings!" << endl;
 
-  cout << "You consumed " << calories << " calories." << endl;
+  cout << "You have consumed " << calories << " calories." << endl;
 
-  cout << "Keep eating Oreos!" << endl;
+  cout << "keep on eating oreos" << endl;
 
   return 0;
 }
@@ -85,14 +85,19 @@ Program Description:
 Design:
 A. INPUT
 Define the input variables including name data type. 
-
+int OreosEaten = 0;
 B. OUTPUT
+
 Define the output variables including data types. 
+double serving = 0.0;
+double calories = 0.0;
 
 C. CALCULATIONS
 Describe calculations used by algorithms in step D.  
 List all formulas. 
 If there are no calculations needed, state there are no calculations.
+const int COOKIES_PER_SERVING = 5;
+const int CALORIES_PER_SERVING = 160;
 
 D. LOGIC and ALGORITHMS
 Design the logic of your program using pseudocode or flowcharts. 
