@@ -43,6 +43,33 @@ using namespace std;
 // https://en.cppreference.com/w/cpp/language/main_function.html
 int main(int argc, char* argv[]) {
   cout << "Hello, World!" << endl;
+ const int COOKIES_PER_SERVING = 5;
+const int CALORIES_PER_SERVING = 160;
+
+  int OreosEaten = 0;
+  doube serving = 0.0;
+  double eaten = 0.0;
+
+cout << "welcome to the oreo cookie calculator" << endl;
+
+  cout << "enter the number of oreos eaten: ";
+  cin >> oreosEaten;
+
+// servings = oreosEaten / COOKIES_PER_SERVING; // No cast incorrect int result
+  servings = static_cast<double>(oreosEaten) / COOKIES_PER_SERVING; // CPP style cast
+  // servings = double(oreosEaten) / COOKIES_PER_SERVING;           // C style cast
+  // servings = oreosEaten / (COOKIES_PER_SERVING + 0.0);           // coererce to float type
+  // servings = 1.0 * oreosEaten / COOKIES_PER_SERVING;             // coererce to float type
+  calories = CALORIES_PER_SERVING * servings;
+
+  cout << fixed << showpoint << setprecision(1);
+
+  cout << oreosEaten << " Oreos equals " << servings << " servings!" << endl;
+
+  cout << "You consumed " << calories << " calories." << endl;
+
+  cout << "Keep eating Oreos!" << endl;
+
   return 0;
 }
 
