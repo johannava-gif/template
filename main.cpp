@@ -32,47 +32,39 @@
 
 
 // ------------- CODE -------------
+
 #include <iostream>
+#include <iomanip>
 
 using namespace std;
 
-// Function prototypes (if any)
-
-
-// Main function
-// https://en.cppreference.com/w/cpp/language/main_function.html
 int main(int argc, char* argv[]) {
-  cout << "Hello, World!" << endl;
- const int COOKIES_PER_SERVING = 5;
-const int CALORIES_PER_SERVING = 160;
+    cout << "Hello, World!" << endl;
 
-  int OreosEaten = 0;
-  doube serving = 0.0;
-  double eaten = 0.0;
+    const int COOKIES_PER_SERVING = 5;
+    const int CALORIES_PER_SERVING = 160;
 
-cout << "welcome to the oreo cookie calculator" << endl;
+    int oreosEaten = 0;
+    double servings = 0.0;
+    double calories = 0.0;
 
-  cout << "enter the number of oreos eaten: ";
-  cin >> oreosEaten;
+    cout << "Welcome to the Oreo cookie calculator" << endl;
 
-// servings = oreosEaten / COOKIES_PER_SERVING; // No cast incorrect int result
-  servings = static_cast<double>(oreosEaten) / COOKIES_PER_SERVING; // CPP style cast
-  // servings = double(oreosEaten) / COOKIES_PER_SERVING;           // C style cast
-  // servings = oreosEaten / (COOKIES_PER_SERVING + 0.0);           // coererce to float type
-  // servings = 1.0 * oreosEaten / COOKIES_PER_SERVING;             // coererce to float type
-  calories = CALORIES_PER_SERVING * servings;
+    cout << "Enter the number of Oreos you eaten: ";
+    cin >> oreosEaten;
 
-  cout << fixed << showpoint << setprecision(1);
+    servings = static_cast<double>(oreosEaten) / COOKIES_PER_SERVING;
+    calories = CALORIES_PER_SERVING * servings;
 
-  cout << oreosEaten << " Oreos equals " << servings << " servings!" << endl;
+    cout << fixed << showpoint << setprecision(1);
 
-  cout << "You have consumed " << calories << " calories." << endl;
+    cout << oreosEaten << " Oreos equals " << servings << " servings!" << endl;
+    cout << "You have consumed " << calories << " calories." << endl;
 
-  cout << "keep on eating oreos" << endl;
+    cout << "Keep on eating Oreos my friend" << endl;
 
-  return 0;
+    return 0;
 }
-
 // Function implementations (if any)
 
 
